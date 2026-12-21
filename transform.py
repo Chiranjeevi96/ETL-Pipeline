@@ -15,10 +15,12 @@ def dropping(data):
     data = data.dropna(subset=['Sales Rep']).reset_index(drop=True)
     return data
 def filling(data):
-    """Function to fill the missing values"""
-    units_mean = data['Units Sold'].mean()
-    revenue_mean = data['Revenue'].mean()
-    data = data.fillna({'Units Sold': units_mean, 'Revenue': revenue_mean})
+    """Fill missing numbers from the neighbouring months of the same region."""
+    data = data.sort_values(["Region", "Month"]).reset_index(drop=True)
+    for col in ["Units Sold", "Revenue"]:
+        data[col] = data.groupby("Region")[col].transform(
+            lambda s: s.interpolate(limit_direction="both")
+        )
     return data
 
 if __name__ == "__main__":
