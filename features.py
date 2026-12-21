@@ -12,6 +12,8 @@ def build_features(data):
 
     df["month_num"] = df["Month"].dt.month
     df["is_festive"] = df["month_num"].isin(FESTIVE_MONTHS).astype(int)
+    prev_month = (df["month_num"] - 2) % 12 + 1
+    df["prev_festive"] = prev_month.isin(FESTIVE_MONTHS).astype(int)
 
     by_region = df.groupby("Region")["Revenue"]
     df["lag_1"] = by_region.shift(1)

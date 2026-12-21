@@ -5,7 +5,7 @@ from sklearn.metrics import mean_absolute_error, root_mean_squared_error
 
 from features import build_features
 
-FEATURES = ["is_festive", "lag_1", "rolling_3"]
+FEATURES = ["is_festive", "prev_festive", "lag_1", "rolling_3"]
 TARGET = "Revenue"
 SPLIT_DATE = "2025-07-01"  # train on the past, test on the future
 
