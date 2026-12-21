@@ -1,0 +1,125 @@
+Region,Month,Sales Rep,Units Sold,Revenue
+Kolkata,2025-02,Deepak,114,41502
+Kolkata,2024-05,Deepak,95,37726
+Kolkata,2024-04,Deepak,98,36566
+Delhi,2024-11,Priya,273,98673
+Chennai,2025-05,Anita,132,48196
+ bangalore ,2025-11,Ravi,215,81269
+ chennai ,2025-06,Anita,127,46824
+Mumbai,2024-02,Suresh,149,53835
+Bangalore,2024-06,Ravi,131,50502
+ kolkata ,2025-08,Deepak,114,41684
+Kolkata,2024-02,Deepak,93,33559
+Mumbai,2024-05,Suresh,141,52547
+Delhi,2025-02,Priya,185,70508
+Mumbai,2025-07,Suresh,183,68137
+Mumbai,2025-12,Suresh,198,74981
+Kolkata,2025-01,Deepak,107,42411
+Mumbai,2025-06,Suresh,181,63988
+Bangalore,2025-02,Ravi,145,55206
+Mumbai,2024-07,,169,59061
+Chennai,2024-03,Anita,98,36288
+Kolkata,2024-12,Deepak,123,48128
+Kolkata,2025-10,Deepak,152,55434
+Mumbai,2024-04,Suresh,138,53372
+Mumbai,2024-12,Suresh,211,78518
+ chennai ,2025-08,Anita,127,N/A
+ bangalore ,2025-04,Ravi,165,61028
+Kolkata,2024-11,Deepak,148,54421
+ bangalore ,2025-09,Ravi,158,60674
+Delhi,2025-10,Priya,,101187
+Delhi,2024-05,Priya,161,59246
+ kolkata ,2025-06,Deepak,123,49454
+Delhi,2024-10,Priya,,95754
+Mumbai,2024-11,Suresh,218,81669
+Chennai,2025-11,Anita,179,66785
+ chennai ,2025-10,Anita,173,64541
+ bangalore ,2025-01,Ravi,141,51963
+Delhi,2025-12,,287,106939
+Bangalore,2024-12,Ravi,179,66756
+Delhi,2025-01,Priya,191,71416
+Delhi,2025-12,Priya,287,106939
+Bangalore,2025-07,Ravi,157,56824
+Mumbai,2024-03,Suresh,133,52547
+Bangalore,2024-03,Ravi,118,41828
+Delhi,2024-06,Priya,163,65399
+ bangalore ,2025-06,Ravi,149,58214
+Chennai,2024-06,Anita,100,39082
+Delhi,2024-08,Priya,184,65722
+Chennai,2025-02,Anita,119,N/A
+Chennai,2024-07,Anita,103,37935
+Mumbai,2024-07,Suresh,169,59061
+ delhi ,2025-05,Priya,216,N/A
+Delhi,2024-09,Priya,179,65023
+Mumbai,2025-03,Suresh,172,65547
+Kolkata,2024-01,Deepak,86,34329
+ kolkata ,2025-07,Deepak,115,42554
+Chennai,2024-04,Anita,106,38776
+Bangalore,2024-04,Ravi,128,47326
+ chennai ,2024-10,Anita,144,52972
+Kolkata,2024-09,Deepak,101,37479
+Chennai,2025-01,Anita,112,42779
+ bangalore ,2025-10,Ravi,189,71507
+ chennai ,2024-09,Anita,114,44073
+Kolkata,2025-03,Deepak,111,41876
+Chennai,2024-05,Anita,100,39726
+Mumbai,2025-11,Suresh,265,95301
+Kolkata,2024-10,Deepak,146,51930
+Delhi,2025-04,Priya,185,69950
+Delhi,2024-03,Priya,,66179
+Chennai,2024-12,Anita,139,49736
+ bangalore ,2024-11,Ravi,190,69217
+Kolkata,2025-05,Deepak,115,43596
+Delhi,2025-11,Priya,255,N/A
+Chennai,2024-08,Anita,,42332
+Bangalore,2025-05,Ravi,150,54371
+ delhi ,2025-03,Priya,202,72131
+Bangalore,2024-02,Ravi,122,47389
+Kolkata,2025-09,Deepak,118,46218
+Kolkata,2025-04,Deepak,121,43254
+Kolkata,2025-12,Deepak,146,53489
+ bangalore ,2024-10,Ravi,178,66648
+Bangalore,2024-05,Ravi,132,47660
+ chennai ,2025-03,Anita,119,44998
+Delhi,2024-07,Priya,172,66923
+Delhi,2024-02,Priya,161,60020
+Delhi,2025-08,Priya,196,76774
+Chennai,2024-11,Anita,165,61526
+Mumbai,2025-05,Suresh,173,62417
+ mumbai ,2025-02,Suresh,159,62824
+ mumbai ,2024-06,Suresh,144,53245
+Kolkata,2024-03,Deepak,101,37210
+ chennai ,2024-01,Anita,104,39290
+Mumbai,2024-09,Suresh,160,56510
+Mumbai,2025-10,Suresh,225,94009
+Mumbai,2025-04,Suresh,191,68361
+ kolkata ,2024-06,Deepak,98,37795
+Mumbai,2025-01,Suresh,154,58220
+ bangalore ,2025-08,Ravi,144,55441
+Bangalore,2024-07,Ravi,126,49212
+Mumbai,2024-08,Suresh,155,58708
+Delhi,2024-04,Priya,176,63239
+Bangalore,2024-01,Ravi,127,45686
+Chennai,2025-09,Anita,133,50587
+Bangalore,2024-08,Ravi,141,50887
+Mumbai,2024-01,Suresh,135,48561
+Mumbai,2024-12,Suresh,211,78518
+Kolkata,2024-07,Deepak,,34239
+Chennai,2025-04,Anita,130,48006
+Bangalore,2024-09,Ravi,142,51329
+ delhi ,2025-07,Priya,218,82529
+Chennai,2025-07,Anita,119,45374
+Delhi,2025-06,Priya,201,76101
+Delhi,2024-01,Priya,159,58521
+Kolkata,2025-10,Deepak,152,55434
+Bangalore,2025-03,Ravi,146,55574
+Mumbai,2024-10,Suresh,202,74041
+ delhi ,2025-09,Priya,203,81000
+ kolkata ,2024-08,Deepak,104,37044
+ bangalore ,2025-12,Ravi,200,75795
+Delhi,2024-12,Priya,234,N/A
+Mumbai,2025-08,Suresh,172,61906
+Kolkata,2025-11,Deepak,151,56095
+Chennai,2024-02,Anita,102,39128
+Mumbai,2025-09,Suresh,177,68660
+Chennai,2025-12,Anita,159,56158
