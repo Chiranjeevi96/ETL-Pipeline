@@ -1,9 +1,9 @@
 import pandas as pd
 
-def extract_data():
+def extract_data(path="data/sales_history.csv"):
     """ Function to extract data from a source."""
 
-    data = pd.read_csv("data/messy_sales_sample.csv")
+    data = pd.read_csv(path)
     return data
 
 if __name__ == "__main__":
